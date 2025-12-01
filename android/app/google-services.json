@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "485869674120",
+    "project_id": "socios-c8e03",
+    "storage_bucket": "socios-c8e03.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:485869674120:android:fe243106e37d3b2317893d",
+        "android_client_info": {
+          "package_name": "com.example.meds"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFQydsMK0Gk4b5wFX2I-Ma3lzvv6e_5hM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:485869674120:android:ca3eaf2cb2911f1d17893d",
+        "android_client_info": {
+          "package_name": "com.example.snackr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFQydsMK0Gk4b5wFX2I-Ma3lzvv6e_5hM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:485869674120:android:e816ea4186658c8d17893d",
+        "android_client_info": {
+          "package_name": "com.example.socios"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFQydsMK0Gk4b5wFX2I-Ma3lzvv6e_5hM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
